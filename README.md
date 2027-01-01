@@ -15,7 +15,7 @@
 
 <img src="00_UT/04-tracker-daily-activities.png" width="90%" alt="Daily activity tracker" />
 
-**Personal Habit Tracker on every platform:** [Web](https://habit-tracker-riyaz.vercel.app/tracker) · [Windows](https://github.com/786riyaz/Electron___Projects/releases/tag/Personal_Habit_Tracker_3_SupaBase_FireBase) · [Android](https://github.com/786riyaz/React_Native___Projects/releases/tag/Personal_Habit_Tracker_3_Supabase_FireBase)
+**Personal Habit Tracker on every platform:** [Web](https://habit-tracker-riyaz.vercel.app/tracker) · [Windows](https://github.com/786riyaz/Personal_Habit_Tracker___ElectronJS/releases/tag/v1.1.1) · [Android](https://github.com/786riyaz/Personal_Habit_Tracker___React_Native/releases/tag/v1.1.1)
 
 </div>
 
@@ -487,8 +487,8 @@ Personal Habit Tracker is available on three platforms. All three use the same S
 | Platform | Get the app | Source code |
 |---|---|---|
 | **Web** | [Open live app](https://habit-tracker-riyaz.vercel.app/tracker) | [Repository](https://github.com/786riyaz/Personal_Habit_Tracker___NextJS) |
-| **Windows** (this project) | [Download](https://github.com/786riyaz/Electron___Projects/releases/tag/Personal_Habit_Tracker_3_SupaBase_FireBase) | [Repository](https://github.com/786riyaz/Electron___Projects/tree/main/03_Personal_Habit_Tracker-Supabase-Firebase) |
-| **Android** | [Download APK](https://github.com/786riyaz/React_Native___Projects/releases/tag/Personal_Habit_Tracker_3_Supabase_FireBase) | [Repository](https://github.com/786riyaz/React_Native___Projects/tree/main/03_Personal_Habit_Tracker-Supabase-Firebase) |
+| **Windows** (this project) | [Download](https://github.com/786riyaz/Personal_Habit_Tracker___ElectronJS/releases/tag/v1.1.1) | [Repository](https://github.com/786riyaz/Personal_Habit_Tracker___ElectronJS) |
+| **Android** | [Download APK](https://github.com/786riyaz/Personal_Habit_Tracker___React_Native/releases/tag/v1.1.1) | [Repository](https://github.com/786riyaz/Personal_Habit_Tracker___React_Native) |
 
 **Stand-alone editions** (no account sync): [Web](https://786riyaz.github.io/Personal_Habit_Tracker___ReactJS) · [Windows](https://github.com/786riyaz/Electron___Projects/releases/tag/Habit_Tracker_1) · [Android](https://github.com/786riyaz/React_Native___Projects/releases/tag/Habit_Tracker_1)
 

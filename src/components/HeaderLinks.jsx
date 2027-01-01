@@ -17,7 +17,7 @@ const LINK_GROUPS = [
     links: [
       {
         label: 'Personal Habit Tracker Windows',
-        url: `${RELEASES}/Electron___Projects/releases/tag/Habit_Tracker_2_SupaBase`,
+        url: 'https://github.com/786riyaz/Personal_Habit_Tracker___ElectronJS/releases/tag/v1.1.1',
       },
       {
         label: 'Personal Habit Tracker Windows - Stand Alone',
@@ -30,7 +30,7 @@ const LINK_GROUPS = [
     links: [
       {
         label: 'Personal Habit Tracker APK',
-        url: `${RELEASES}/React_Native___Projects/releases/tag/Habit_Tracker_1_SupaBase`,
+        url: 'https://github.com/786riyaz/Personal_Habit_Tracker___React_Native/releases/tag/v1.1.1',
       },
       {
         label: 'Personal Habit Tracker APK - Stand Alone',
